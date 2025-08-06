@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  body {
+    background-color: #0e0f0f;
+    color: #f50c0c;
+  }
+  
+  header {
+    background-color: #f0f0f5;
+    padding: 20px 60px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header h1 {
+    font-size: 26px;
+    color: #1a73e8;
+  }
+  
+  nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+  }
+  
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    background-color: #e3f2fd;
+  }
+  
+  .hero-text {
+    max-width: 500px;
+  }
+  
+  .hero-text h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #1a237e;
+  }
+  
+  .hero-text h2 span {
+    background-color: #1a73e8;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+  
+  .hero-text p {
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+  
+  .hero-text button {
+    padding: 10px 20px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .hero-img img {
+    max-width: 450px;
+    border-radius: 10px;
+  }
+  
+  .stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 40px;
+    background-color: #fff;
+  }
+  
+  .stats div {
+    text-align: center;
+    margin: 10px 20px;
+  }
+  
+  .stats h3 {
+    font-size: 22px;
+    color: #1a73e8;
+  }
+  
+  .features {
+    padding: 60px 40px;
+    background-color: #ffffff;
+  }
+  
+  .features h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #1a237e;
+  }
+  
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+  }
+  
+  .feature-card {
+    background-color: #f1f8ff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    text-align: center;
+  }
+  
+  .feature-card h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #0d47a1;
+  }
+  
+  footer {
+    background-color: #1a73e8;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: 500;
+  }
+  .testimonials {
+    background-color: #f0f4f8;
+    padding: 60px 40px;
+    text-align: center;
+  }
+  
+  .testimonials h2 {
+    font-size: 28px;
+    color: #1a237e;
+    margin-bottom: 40px;
+  }
+  
+  .testimonial-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .testimonial {
+    background: #fff;
+    border-left: 5px solid #1a73e8;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  }
+  
+  .testimonial p {
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+  
+  .testimonial h4 {
+    text-align: right;
+    color: #1a73e8;
+  }
+  
+
+  .cta {
+    background-color: #1a73e8;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .cta h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+  }
+  
+  .cta p {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  .cta button {
+    padding: 12px 24px;
+    background: white;
+    color: #1a73e8;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .cta button:hover {
+    background-color: #e8f0fe;
+  }
+  
+  
+  .feature-card:hover, .testimonial:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  }
+  
+  .hero-text button:hover {
+    background-color: #0c5cd2;
+  }
+  
+
+  @media (max-width: 768px) {
+    .hero {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .hero-img {
+      margin-top: 30px;
+    }
+  
+    .stats {
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .features-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .testimonial-grid {
+      flex-direction: column;
+    }
+  }
